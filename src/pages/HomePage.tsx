@@ -227,7 +227,10 @@ export default function HomePage() {
       title="Quality & Professionalism You Can Rely On"
       description="We are proud to be recognized by leading industry organizations and partner with top manufacturers."
       names={[
-        "http://img.b2bpic.net/free-photo/certified-warranty-guarantee-insurance-assurance-concept_53876-127984.jpg",        "http://img.b2bpic.net/free-photo/3d-environment-project-scene_23-2148896044.jpg",        "http://img.b2bpic.net/free-vector/gradient-patented-label-collection_23-2149733574.jpg",        "http://img.b2bpic.net/free-vector/summer-sales-badges_1057-799.jpg",        "http://img.b2bpic.net/free-photo/multi-racial-builders-handshaking-outdoors-wearing-uniform-talking-about-new-glass-building-working-poject-city-infrastructure_1157-50877.jpg",        "http://img.b2bpic.net/free-photo/3d-syrian-flag-emblem-eight-pointed-star-shape_187299-49275.jpg",        "http://img.b2bpic.net/free-photo/person-creating-roof-house-with-his-hands_23-2148301712.jpg"
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/NATE_Logo.svg/1200px-NATE_Logo.svg.png",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/US_Environmental_Protection_Agency_logo.svg/1200px-US_Environmental_Protection_Agency_logo.svg.png",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/ASHRAE_logo.svg/1200px-ASHRAE_logo.svg.png",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Energy_Star_logo.svg/1200px-Energy_Star_logo.svg.png"
       ]}
     />
     </SectionErrorBoundary>
