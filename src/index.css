@@ -167,11 +167,36 @@ h6 {
   /* WEBILD_PRIMARY_BUTTON */
   /* @primaryButtons/neon-outline */
   background: var(--color-primary-cta);
-  box-shadow: 0 0 5px color-mix(in srgb, var(--color-accent) 50%, transparent), 0 0 15px color-mix(in srgb, var(--color-accent) 30%, transparent), 0 0 30px color-mix(in srgb, var(--color-accent) 15%, transparent), inset 0 0 8px color-mix(in srgb, var(--color-accent) 10%, transparent);
+  box-shadow: 0 7px 0px var(--color-background-accent);
+  transition: all 0.1s ease-in-out;
+  transform: translateZ(0);
+}
+
+.primary-button:hover {
+  transform: translateZ(5px);
+  box-shadow: 0 2px 0px var(--color-background-accent);
+}
+
+.primary-button:active {
+  transform: translateY(5px) translateZ(0);
+  box-shadow: 0 0px 0px var(--color-background-accent);
 }
 
 .secondary-button {
   /* WEBILD_SECONDARY_BUTTON */
   /* @secondaryButtons/solid */
   background: var(--color-secondary-cta);
+  box-shadow: 0 7px 0px var(--color-accent);
+  transition: all 0.1s ease-in-out;
+  transform: translateZ(0);
+}
+
+.secondary-button:hover {
+  transform: translateZ(5px);
+  box-shadow: 0 2px 0px var(--color-accent);
+}
+
+.secondary-button:active {
+  transform: translateY(5px) translateZ(0);
+  box-shadow: 0 0px 0px var(--color-accent);
 }
