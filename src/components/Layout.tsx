@@ -113,6 +113,7 @@ export default function Layout() {
         },
       ]}
       copyright="© 2024 ComfortCo HVAC. All rights reserved."
+      links={[]}
     />
       </SectionErrorBoundary>
     </StyleProvider>
