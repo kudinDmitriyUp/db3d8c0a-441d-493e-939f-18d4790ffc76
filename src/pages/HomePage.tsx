@@ -25,7 +25,7 @@ export default function HomePage() {
         text: "Learn More",
         href: "#about",
       }}
-      imageSrc="http://img.b2bpic.net/free-photo/close-up-heat-pump-outside-home_23-2149250262.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/close-up-heat-pump-outside-home_23-2149250262.jpg?_wi=1"
     />
     </SectionErrorBoundary>
   </div>
@@ -40,7 +40,7 @@ export default function HomePage() {
         text: "Our Story",
         href: "#",
       }}
-      imageSrc="http://img.b2bpic.net/free-photo/repairmen-taking-apart-hvac-system_482257-92028.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/repairmen-taking-apart-hvac-system_482257-92028.jpg?_wi=1"
     />
     </SectionErrorBoundary>
   </div>
@@ -75,7 +75,7 @@ export default function HomePage() {
             "Boiler",
             "Heat Pump",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-heat-pump-outside-home_23-2149250262.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-heat-pump-outside-home_23-2149250262.jpg?_wi=2",
           imageAlt: "air conditioning system icon",
         },
         {
@@ -88,7 +88,7 @@ export default function HomePage() {
             "Humidify",
             "Purify",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/repairmen-taking-apart-hvac-system_482257-92028.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/repairmen-taking-apart-hvac-system_482257-92028.jpg?_wi=2",
           imageAlt: "air conditioning system icon",
         },
       ]}
