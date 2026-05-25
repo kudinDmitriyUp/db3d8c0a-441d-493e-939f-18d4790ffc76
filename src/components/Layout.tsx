@@ -8,32 +8,25 @@ import { StyleProvider } from "@/components/ui/StyleProvider";
 export default function Layout() {
   const navItems = [
   {
-    "name": "Home",
-    "href": "#home"
+    "name": "Home",    "href": "#home"
   },
   {
-    "name": "About",
-    "href": "#about"
+    "name": "About",    "href": "#about"
   },
   {
-    "name": "Services",
-    "href": "#services"
+    "name": "Services",    "href": "#services"
   },
   {
-    "name": "Plans",
-    "href": "#plans"
+    "name": "Plans",    "href": "#plans"
   },
   {
-    "name": "Testimonials",
-    "href": "#testimonials"
+    "name": "Testimonials",    "href": "#testimonials"
   },
   {
-    "name": "FAQ",
-    "href": "#faq"
+    "name": "FAQ",    "href": "#faq"
   },
   {
-    "name": "Social Proof",
-    "href": "#social-proof"
+    "name": "Social Proof",    "href": "#social-proof"
   }
 ];
 
@@ -44,9 +37,7 @@ export default function Layout() {
         <NavbarInline
       logo="ComfortCo HVAC"
       ctaButton={{
-        text: "Get a Free Quote",
-        href: "#contact",
-      }}
+        text: "Get a Free Quote",        href: "#contact"}}
      navItems={navItems} />
       </SectionErrorBoundary>
       <main className="flex-grow">
@@ -57,62 +48,40 @@ export default function Layout() {
       brand="ComfortCo HVAC"
       columns={[
         {
-          title: "Services",
-          items: [
+          title: "Services",          items: [
             {
-              label: "AC Repair & Installation",
-              href: "#services",
-            },
+              label: "AC Repair & Installation",              href: "#services"},
             {
-              label: "Heating Solutions",
-              href: "#services",
-            },
+              label: "Heating Solutions",              href: "#services"},
             {
-              label: "Maintenance Plans",
-              href: "#plans",
-            },
+              label: "Maintenance Plans",              href: "#plans"},
             {
-              label: "Indoor Air Quality",
-              href: "#services",
-            },
+              label: "Indoor Air Quality",              href: "#services"},
           ],
         },
         {
-          title: "Company",
-          items: [
+          title: "Company",          items: [
             {
-              label: "About Us",
-              href: "#about",
-            },
+              label: "About Us",              href: "#about"},
             {
-              label: "Testimonials",
-              href: "#testimonials",
-            },
+              label: "Testimonials",              href: "#testimonials"},
             {
-              label: "FAQ",
-              href: "#faq",
-            },
+              label: "FAQ",              href: "#faq"},
             {
-              label: "Contact",
-              href: "#contact",
-            },
+              label: "Contact",              href: "#contact"},
           ],
         },
         {
-          title: "Legal",
-          items: [
+          title: "Legal",          items: [
             {
-              label: "Privacy Policy",
-              href: "#",
-            },
+              label: "Privacy Policy",              href: "#"},
             {
-              label: "Terms of Service",
-              href: "#",
-            },
+              label: "Terms of Service",              href: "#"},
           ],
         },
       ]}
       copyright="© 2024 ComfortCo HVAC. All rights reserved."
+      links={[]}
     />
       </SectionErrorBoundary>
     </StyleProvider>
