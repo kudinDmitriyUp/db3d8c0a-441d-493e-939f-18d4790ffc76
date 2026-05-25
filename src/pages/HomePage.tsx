@@ -27,37 +27,6 @@ export default function HomePage() {
     </SectionErrorBoundary>
   </div>
 
-  <div id="why-choose-us" data-section="why-choose-us">
-    <SectionErrorBoundary name="why-choose-us">
-      <FeaturesIconCards
-        tag="Why Choose Us"
-        title="Experience the ComfortCo Difference"
-        description="We are dedicated to providing exceptional HVAC services with a focus on reliability, expertise, and customer satisfaction."
-        features={[
-          {
-            title: "24/7 Emergency Service",
-            description: "HVAC emergencies don't wait, and neither do we. Our team is available around the clock to ensure your comfort and safety.",
-            icon: CheckCircle,
-          },
-          {
-            title: "Certified & Experienced Technicians",
-            description: "Our technicians are highly trained, certified, and continuously updated on the latest HVAC technologies and best practices.",
-            icon: CheckCircle,
-          },
-          {
-            title: "100% Satisfaction Guarantee",
-            description: "Your peace of mind is our priority. We stand behind our work with a satisfaction guarantee on all services.",
-            icon: CheckCircle,
-          },
-          {
-            title: "Transparent Pricing",
-            description: "No surprises, just honest and upfront pricing. You'll always know the cost before any work begins.",
-            icon: CheckCircle,
-          },
-        ]}
-      />
-    </SectionErrorBoundary>
-  </div>
 
   <div id="about" data-section="about">
     <SectionErrorBoundary name="about">
@@ -72,37 +41,6 @@ export default function HomePage() {
     </SectionErrorBoundary>
   </div>
 
-  <div id="why-choose-us" data-section="why-choose-us">
-    <SectionErrorBoundary name="why-choose-us">
-      <FeaturesIconCards
-        tag="Why Choose Us"
-        title="Experience the ComfortCo Difference"
-        description="We are dedicated to providing exceptional HVAC services with a focus on reliability, expertise, and customer satisfaction."
-        features={[
-          {
-            title: "24/7 Emergency Service",
-            description: "HVAC emergencies don't wait, and neither do we. Our team is available around the clock to ensure your comfort and safety.",
-            icon: CheckCircle,
-          },
-          {
-            title: "Certified & Experienced Technicians",
-            description: "Our technicians are highly trained, certified, and continuously updated on the latest HVAC technologies and best practices.",
-            icon: CheckCircle,
-          },
-          {
-            title: "100% Satisfaction Guarantee",
-            description: "Your peace of mind is our priority. We stand behind our work with a satisfaction guarantee on all services.",
-            icon: CheckCircle,
-          },
-          {
-            title: "Transparent Pricing",
-            description: "No surprises, just honest and upfront pricing. You'll always know the cost before any work begins.",
-            icon: CheckCircle,
-          },
-        ]}
-      />
-    </SectionErrorBoundary>
-  </div>
 
   <div id="services" data-section="services">
     <SectionErrorBoundary name="services">
