@@ -13,9 +13,7 @@ export default function Layout() {
   {
     "name": "About",    "href": "#about"
   },
-  {
-    "name": "Services",    "href": "#services"
-  },
+
   {
     "name": "Plans",    "href": "#plans"
   },
