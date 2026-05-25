@@ -27,7 +27,9 @@ export default function Layout() {
   },
   {
     "name": "Social Proof",    "href": "#social-proof"
-  }
+  },
+  { name: "Services", href: "/services" },
+
 ];
 
   return (
