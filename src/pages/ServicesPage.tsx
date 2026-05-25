@@ -1,70 +1,27 @@
-import { routes } from "@/routes";
-import NavbarCentered from "@/components/ui/NavbarCentered";
-import HeroSplit from "@/components/sections/hero/HeroSplit";
-import FeaturesAlternatingSplit from "@/components/sections/features/FeaturesAlternatingSplit";
-import ContactCta from "@/components/sections/contact/ContactCta";
-import FooterSimple from "@/components/sections/footer/FooterSimple";
+import Button from "@/components/ui/Button";
+import HeroBackgroundSlot from "@/components/ui/HeroBackgroundSlot";
+import TextAnimation from "@/components/ui/TextAnimation";
+import ImageOrVideo from "@/components/ui/ImageOrVideo";
+import ScrollReveal from "@/components/ui/ScrollReveal";
+import { cls } from "@/lib/utils";
+import FeaturesIconCards from "@/components/sections/features/FeaturesIconCards";
 
-const ServicesPage = () => {
+export default function ServicesPage() {
   return (
-    <div className="flex min-h-screen flex-col">
-      <NavbarCentered
-        logo="Brand"
-        navItems={routes.map((r) => ({ name: r.label, href: r.path }))}
-        ctaButton={{ text: "Get Started", href: "/contact" }}
-      />
-      <main className="flex-grow">
-        <HeroSplit
-          tag="Our Services"
-          title="Empowering Your Vision with Expert Solutions"
-          description="We provide comprehensive services designed to elevate your business and achieve your strategic goals with precision and innovation."
-          primaryButton={{ text: "Explore Services", href: "/services#list" }}
-          secondaryButton={{ text: "Contact Us", href: "/contact" }}
-          imageSrc="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-        />
-
-        <FeaturesAlternatingSplit
-          tag="What We Offer"
-          title="Tailored Services for Every Need"
-          description="From initial consultation to ongoing support, our services are crafted to deliver measurable results and sustainable growth."
-          items={[
-            {
-              title: "Strategy & Consulting",
-              description: "Develop robust strategies and gain expert insights to navigate complex challenges and seize new opportunities.",
-              imageSrc: "https://images.unsplash.com/photo-1552664730-d307ca884994?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-            },
-            {
-              title: "Development & Implementation",
-              description: "Build cutting-edge solutions and seamlessly integrate them into your existing infrastructure for maximum impact.",
-              imageSrc: "https://images.unsplash.com/photo-1550009158-9ebf69173e03?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-            },
-            {
-              title: "Support & Optimization",
-              description: "Ensure peak performance with continuous monitoring, proactive maintenance, and ongoing optimization services.",
-              imageSrc: "https://images.unsplash.com/photo-1581092676839-a17897284729?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-            },
-          ]}
-        />
-
-        <ContactCta
-          title="Ready to Transform Your Business?"
-          description="Connect with our team today to discuss your unique needs and discover how our services can drive your success."
-          primaryButton={{ text: "Get a Free Consultation", href: "/contact" }}
-          secondaryButton={{ text: "Learn More", href: "/about" }}
-        />
-      </main>
-      <FooterSimple
-        logo="Brand"
-        links={routes.map((r) => ({ name: r.label, href: r.path }))}
-        socialLinks={[
-          { name: "Twitter", href: "#", icon: "🐦" },
-          { name: "LinkedIn", href: "#", icon: "💼" },
-          { name: "Facebook", href: "#", icon: "📘" },
-        ]}
-        copyright="© 2024 Brand. All rights reserved."
-      />
-    </div>
+    <>
+      <div data-webild-section="HeroSplit"><section aria-label="Hero section" className="relative flex items-center h-fit md:h-svh pt-25 pb-20 md:py-0"><HeroBackgroundSlot /><div className="flex flex-col md:flex-row items-center gap-10 md:gap-20 w-content-width mx-auto"><div className="w-full md:w-1/2"><div className="flex flex-col items-center md:items-start gap-3"><div className="px-3 py-1 mb-1 text-sm card rounded w-fit"><p>Expert HVAC Solutions</p></div><TextAnimation text="Comprehensive HVAC Services for Unmatched Home Comfort" variant="fade" gradientText={true} tag="h1" className="text-7xl 2xl:text-8xl font-medium text-center md:text-left text-balance" /><TextAnimation text="At ComfortCo HVAC, we provide a full spectrum of heating, ventilation, and air conditioning services designed to keep your home perfectly comfortable year-round. Trust our certified technicians for reliable installations, meticulous maintenance, and swift repairs, ensuring optimal system performance and energy efficiency." variant="fade" gradientText={false} tag="p" className="max-w-8/10 text-lg md:text-xl leading-tight text-center md:text-left" /><div className="flex flex-wrap max-md:justify-center gap-3 mt-3"><Button text="Schedule Service" href="/contact" variant="primary" /><Button text="View All Services" href="/services#our-offerings" variant="secondary" animationDelay={0.1} /></div></div></div><ScrollReveal variant="fade" delay={0.2} className="w-full md:w-1/2 h-100 md:h-[65vh] md:max-h-[75svh] p-3 xl:p-4 2xl:p-5 card rounded overflow-hidden"><ImageOrVideo imageSrc="https://img.freepik.com/premium-photo/professional-hvac-technician-inspecting-air-conditioning-unit-residential-home-ensuring-optimal-performance-energy-efficiency_964860-10900.jpg" /></ScrollReveal></div></section></div>
+      <div data-webild-section="FeaturesAlternatingSplit"><section aria-label="Features section" className="py-20"><div className="flex flex-col gap-8"><div className="flex flex-col items-center w-content-width mx-auto gap-2"><div className="px-3 py-1 mb-1 text-sm card rounded w-fit"><p>Our Expertise</p></div><TextAnimation text="Comprehensive HVAC Services for Unmatched Home Comfort" variant="fade-blur" gradientText={true} tag="h2" className="text-6xl font-medium text-center text-balance" /><TextAnimation text="At ComfortCo HVAC, we offer a full spectrum of heating, ventilation, and air conditioning services designed to keep your home perfectly comfortable and energy-efficient all year long. Trust our certified technicians for reliable solutions." variant="fade-blur" gradientText={false} tag="p" className="md:max-w-6/10 text-lg leading-tight text-center" /><div className="flex flex-wrap justify-center gap-3 mt-3"><Button text="Schedule Service" href="/contact" variant="primary" /><Button text="Get a Free Quote" href="/contact#quote" variant="secondary" animationDelay={0.1} /></div></div><div className="flex flex-col gap-5 w-content-width mx-auto"><ScrollReveal variant="fade-blur" key="Expert Heating Services" className="flex flex-col gap-5 md:gap-12 p-5 md:p-12 card rounded md:flex-row-reverse"><div className="flex flex-col justify-center w-full md:w-1/2 gap-3"><span className="flex items-center justify-center size-8 mb-1 text-sm rounded primary-button text-primary-cta-text">1</span><h3 className="text-4xl md:text-5xl font-medium leading-tight text-balance">Expert Heating Services</h3><p className="text-base leading-tight text-balance">Stay warm through the coldest months with our reliable heating system installation, repair, and routine maintenance.</p></div><div className="w-full md:w-1/2 aspect-square rounded overflow-hidden"><ImageOrVideo imageSrc="https://img.freepik.com/free-photo/heating-system-installation-service_23-2150920400.jpg" /></div></ScrollReveal>
+<ScrollReveal variant="fade-blur" key="Efficient Air Conditioning" className="flex flex-col gap-5 md:gap-12 p-5 md:p-12 card rounded md:flex-row-reverse"><div className="flex flex-col justify-center w-full md:w-1/2 gap-3"><span className="flex items-center justify-center size-8 mb-1 text-sm rounded primary-button text-primary-cta-text">2</span><h3 className="text-4xl md:text-5xl font-medium leading-tight text-balance">Efficient Air Conditioning</h3><p className="text-base leading-tight text-balance">Beat the summer heat with our top-tier AC repair, new system installation, and preventative cooling maintenance.</p></div><div className="w-full md:w-1/2 aspect-square rounded overflow-hidden"><ImageOrVideo imageSrc="https://img.freepik.com/free-photo/air-conditioner-repair-service_23-2150920401.jpg" /></div></ScrollReveal>
+<ScrollReveal variant="fade-blur" key="Preventative Maintenance Plans" className="flex flex-col gap-5 md:gap-12 p-5 md:p-12 card rounded md:flex-row-reverse"><div className="flex flex-col justify-center w-full md:w-1/2 gap-3"><span className="flex items-center justify-center size-8 mb-1 text-sm rounded primary-button text-primary-cta-text">3</span><h3 className="text-4xl md:text-5xl font-medium leading-tight text-balance">Preventative Maintenance Plans</h3><p className="text-base leading-tight text-balance">Ensure peak performance and extend the lifespan of your HVAC systems with our comprehensive, year-round maintenance programs.</p></div><div className="w-full md:w-1/2 aspect-square rounded overflow-hidden"><ImageOrVideo imageSrc="https://img.freepik.com/free-photo/hvac-technician-checking-air-conditioning-unit_23-2150920402.jpg" /></div></ScrollReveal>
+<ScrollReveal variant="fade-blur" key="Indoor Air Quality Solutions" className="flex flex-col gap-5 md:gap-12 p-5 md:p-12 card rounded md:flex-row-reverse"><div className="flex flex-col justify-center w-full md:w-1/2 gap-3"><span className="flex items-center justify-center size-8 mb-1 text-sm rounded primary-button text-primary-cta-text">4</span><h3 className="text-4xl md:text-5xl font-medium leading-tight text-balance">Indoor Air Quality Solutions</h3><p className="text-base leading-tight text-balance">Breathe easier with our advanced solutions for air filtration, humidification, and ventilation, creating a healthier home environment.</p></div><div className="w-full md:w-1/2 aspect-square rounded overflow-hidden"><ImageOrVideo imageSrc="https://img.freepik.com/free-photo/air-purifier-home-interior_23-2150920403.jpg" /></div></ScrollReveal></div></div></section></div>
+      <div data-webild-section="FeaturesIconCards"><FeaturesIconCards
+        tag="Expert HVAC Care"
+        title="Comprehensive HVAC Solutions for Ultimate Home Comfort"
+        description="At ComfortCo HVAC, we provide a full range of heating, ventilation, and air conditioning services designed to keep your home comfortable and efficient year-round. Trust our certified experts for reliable solutions."
+        primaryButton={{"text":"Schedule Service","href":"/contact"}}
+        secondaryButton={{"text":"Learn More","href":"/about"}}
+        features={[{"icon":"Thermometer","title":"Reliable Heating Services","description":"Ensure your home stays warm and cozy all winter with our expert heating system installation, repair, and maintenance."},{"icon":"Snowflake","title":"Efficient Cooling Solutions","description":"Beat the heat with our comprehensive AC services, guaranteeing optimal performance and refreshing comfort throughout summer."},{"icon":"Settings","title":"Preventative Maintenance Plans","description":"Extend the life of your systems and prevent costly breakdowns with our tailored maintenance plans for peak efficiency."},{"icon":"AirVent","title":"Enhanced Indoor Air Quality","description":"Breathe easier with our solutions for cleaner, healthier indoor air, including purifiers, humidifiers, and ventilation."},{"icon":"Wrench","title":"Emergency Repairs","description":"Count on us for prompt and reliable emergency HVAC repairs, ensuring your comfort is restored quickly."}]}
+      /></div>
+    </>
   );
-};
-
-export default ServicesPage;
+}
